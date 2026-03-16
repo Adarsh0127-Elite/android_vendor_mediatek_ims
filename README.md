@@ -20,7 +20,7 @@
 1. **Clone this repository to your AOSP source tree**,:
 
 ```
-git clone https://github.com/techyminati/android_vendor_mediatek_ims vendor/mediatek/ims/
+git clone https://github.com/Adarsh0127-Elite/android_vendor_mediatek_ims vendor/mediatek/ims/
 ```
 
 2. **In your device-specific product makefile**, inherit the IMS configuration:
@@ -48,4 +48,4 @@ $(call inherit-product, vendor/mediatek/ims/ims.mk)
 This repository is licensed under Apache License 2.0
 
 ## About
-Maintained by [Aryan Sinha](https://github.com/techyminati)
+Maintained by [Adarsh](https://github.com/Adarsh0127-Elite)
